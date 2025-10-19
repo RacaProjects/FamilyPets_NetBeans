@@ -1,0 +1,65 @@
+body {
+    background-image: url("img/background_pets.jpg");
+    background-size: cover;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.form-container {
+    background: rgba(255,255,255,0.94);
+    border-radius: 14px;
+    max-width: 390px;
+    margin: 48px auto 0 auto;
+    padding: 26px 32px 24px 32px;
+    box-shadow: 0 8px 48px rgba(0,0,0,0.19);
+    position: relative;
+}
+
+h2 {
+    
+    color: #377af9;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.2px;
+    text-shadow: 0 2px 5px #eee;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 6px;
+    color: #222;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="number"] {
+    width: 97%;
+    padding: 10px 8px;
+    margin-bottom: 11px;
+    border-radius: 5px;
+    border: 1.7px solid #cfd8dc;
+    font-size: 1.05rem;
+    transition: border 0.22s;
+}
+.form-container input[type="text"]:focus,
+.form-container input[type="number"]:focus {
+    border: 1.7px solid #377af9;
+    outline: none;
+}
+
+.form-container .boton {
+    background: #377af9;
+    color: #fff;
+    border: none;
+    padding: 10px 17px;
+    margin-right: 7px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.21s;
+}
+.form-container .boton:hover {
+    background: #255bbd;
+}

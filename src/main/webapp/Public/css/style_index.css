@@ -1,0 +1,65 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 18/10/2025, 1:09:19 p. m.
+    Author     : raul_
+*/
+
+selector {
+  background-image: url("img/background_pets.jpg");
+  background-repeat: no-repeat;
+  background-size: 100%;
+
+}
+
+body {
+    background-image: url("img/background_pets.jpg");
+    background-image: url("img/background_pets.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 420px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 28px 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #377af9;
+    font-size: 2rem;
+    margin-bottom: 18px;
+}
+
+nav {
+    margin-bottom: 14px;
+}
+
+.boton {
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 7px;
+    padding: 10px 18px;
+    background: #377af9;
+    color: #fff;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.boton:hover {
+    background: #255bbd;
+}
+
+p {
+    color: #626262;
+    font-size: 1.05rem;
+}
